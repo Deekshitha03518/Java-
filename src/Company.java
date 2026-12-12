@@ -1,3 +1,11 @@
+//abstract = Used to define classes and methods
+//           Abstraction is the process of hiding implementation details
+//           and only showing the essential features
+//           Abstract classes can't be instantiated directly
+//           can contain 'abstract' methods (which must be implemented)
+//           can contain 'concrete' methods (which are inherited)
+
+
 abstract class Employee {
     String name;
     int id;
