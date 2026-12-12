@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class Sum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        try {
+            System.out.print("Enter first number: ");
+            String s1 = sc.nextLine();
+
+            System.out.print("Enter second number: ");
+            String s2 = sc.nextLine();
+
+            int a = Integer.parseInt(s1);
+            int b = Integer.parseInt(s2);
+
+            int sum = a + b;
+
+            System.out.println("Sum = " + sum);
+        }
+        catch (NumberFormatException e) {
+            System.out.println("Please enter valid numbers!");
+        }
+    }
+}
