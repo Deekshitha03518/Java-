@@ -1,31 +1,28 @@
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Scanner;
 
 public class Code28 {
-    public static void main(){
+    public static void main() {
 
         //ArrayList = A resizeable array that stores object (autoboxing).
         //            Arrays are fixed in size, but ArrayLists can change.
 
-        ArrayList<String> fruits = new ArrayList<>();
+        Scanner scanner = new Scanner(System.in);
 
-        fruits.add("Apple");
-        fruits.add("Orange");
-        fruits.add("Banana");
-        fruits.add("Coconut");
+        ArrayList<String> foods = new ArrayList<>();
 
-        fruits.remove(0);
-        fruits.set(0,"Pineapple");
+        System.out.print("Enter the number of food you would like to have: ");
+        int numOfFood = scanner.nextInt();
+        scanner.nextLine();
 
-        System.out.println(fruits.get(0));
-        System.out.println(fruits.size());
-
-        Collections.sort(fruits);
-
-        System.out.println(fruits);
-
-        for(String fruit:fruits){
-            System.out.println(fruit);
+        for (int i = 1; i <= numOfFood; i++) {
+            System.out.print("Enter the food " + i + ": ");
+            String food = scanner.nextLine();
+            foods.add(food);
         }
+        System.out.println(foods);
+        scanner.close();
+
     }
 }
